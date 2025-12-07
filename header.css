@@ -1,0 +1,75 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  background: white;
+  direction: ltr;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #7a4ff3;
+}
+
+.search-bar {
+  width: 40%;
+  height: 45px;
+  background: #f4f6f8;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+}
+
+.search-bar input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.sell-btn {
+  padding: 9px 18px;
+  background: #7a4ff3;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* CATEGORIES */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px 0;
+  font-size: 16px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.categories span {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.categories span:hover {
+  color: #7a4ff3;
+  font-weight: 600;
+}
